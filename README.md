@@ -137,7 +137,7 @@ tag_types (1) ←── (N) tags (1) ←── (N) moves_to_tags (N) ──→ (
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) 20+
+- [Node.js](https://nodejs.org/) 22.22.2+ (22.x), 24.15.0+ (24.x), or 26+
 - npm
 
 ### Local Development
@@ -176,7 +176,7 @@ The app auto-deploys to GitHub Pages on every push to `main` via GitHub Actions.
 
 **Workflow:** `.github/workflows/deploy.yml`
 
-1. Checkout → Node.js 20 setup → `npm install` → `npm run build`
+1. Checkout → Node.js 22 setup → `npm ci` → `npm run build`
 2. Deploy `frontend/build/` to GitHub Pages
 
 **Required GitHub Secrets:**
