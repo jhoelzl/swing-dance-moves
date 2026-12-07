@@ -24,7 +24,7 @@
 	},
 	"devDependencies": {
 		"@electric-sql/pglite": "^0.6.0",
-		"@capacitor/cli": "^8.6.3",
+		"@capacitor/cli": "^9.0.0",
 		"@eslint/js": "^10.0.1",
 		"@katama-labs/vite-pwa-sveltekit": "^2.0.0",
 		"@supabase/supabase-js": "^2.119.2",
