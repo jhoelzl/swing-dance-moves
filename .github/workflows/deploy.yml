@@ -29,7 +29,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup Node.js
-        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: 22.23.5
           cache: "npm"
@@ -39,7 +39,7 @@ jobs:
         run: npm ci
 
       - name: Load secrets from 1Password
-        uses: 1password/load-secrets-action@70062d7a876d3eb6334754fa26efd2fbd90c32f2
+        uses: 1password/load-secrets-action@55bb48c218ea7595f76ba4566718d9d09d9ab9c8
         with:
           export-env: true
           version: 2.30.0
